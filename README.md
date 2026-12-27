@@ -4,13 +4,6 @@
 
 I build practical AI-powered applications, specializing in computer vision, LLM-based systems, and production AI solutions.
 
-### Areas of Interest
-- Generative AI & LLM Applications
-- Retrieval-Augmented Generation (RAG)
-- Computer Vision & Deep Learning
-- Model Training, Fine-tuning & Evaluation
-- AI Deployment & System Integration
-
 ### Tech Stack
 
 **AI, Machine Learning & Computer Vision**
