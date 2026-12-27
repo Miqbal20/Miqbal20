@@ -1,6 +1,6 @@
 # Welcome
 
-**Hi, I'm Muhammad Iqbal - Software Engineer**
+**Hi, I'm Iqbal - Software Engineer**
 
 I build practical AI-powered applications, specializing in computer vision, LLM-based systems, and production AI solutions.
 
